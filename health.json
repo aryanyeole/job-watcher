@@ -2,8 +2,8 @@
   "1Password": {
     "consecutive_failures": 0,
     "last_job_count": 79,
-    "last_success": "2026-11-28T21:44:51.301263+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.202049+00:00",
+    "runs": 342
   },
   "AQR Capital": {
     "consecutive_failures": 0,
@@ -14,14 +14,14 @@
   "Abnormal Security": {
     "consecutive_failures": 0,
     "last_job_count": 83,
-    "last_success": "2026-11-28T21:44:51.233412+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.304665+00:00",
+    "runs": 342
   },
   "Abridge": {
     "consecutive_failures": 0,
     "last_job_count": 34,
-    "last_success": "2026-11-28T21:44:51.166200+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.119032+00:00",
+    "runs": 342
   },
   "Adobe": {
     "consecutive_failures": 0,
@@ -34,14 +34,14 @@
   "Adyen": {
     "consecutive_failures": 0,
     "last_job_count": 233,
-    "last_success": "2026-11-28T21:44:51.585912+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.569371+00:00",
+    "runs": 342
   },
   "Affirm": {
     "consecutive_failures": 0,
     "last_job_count": 218,
-    "last_success": "2026-11-28T21:44:51.560978+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.576258+00:00",
+    "runs": 342
   },
   "Airbnb": {
     "consecutive_failures": 0,
@@ -52,20 +52,20 @@
   "Airbyte": {
     "consecutive_failures": 0,
     "last_job_count": 14,
-    "last_success": "2026-11-28T21:44:51.140564+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.133963+00:00",
+    "runs": 342
   },
   "Airship": {
     "consecutive_failures": 0,
     "last_job_count": 5,
-    "last_success": "2026-11-28T21:44:51.176227+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.208468+00:00",
+    "runs": 342
   },
   "Airtable": {
     "consecutive_failures": 0,
     "last_job_count": 7,
-    "last_success": "2026-11-28T21:44:51.171714+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.213535+00:00",
+    "runs": 342
   },
   "Akuna Capital": {
     "consecutive_failures": 0,
@@ -76,41 +76,41 @@
   "Align Technology": {
     "consecutive_failures": 0,
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:45:04.362027+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:21.438329+00:00",
+    "runs": 331
   },
   "Alloy": {
     "consecutive_failures": 0,
     "last_job_count": 34,
-    "last_success": "2026-11-28T21:44:51.324663+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.245204+00:00",
+    "runs": 342
   },
   "Amplitude": {
-    "consecutive_failures": 221,
+    "consecutive_failures": 222,
     "failure_alerted_at_run": 302,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/amplitude/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/amplitude/jobs?content=true",
-    "last_failure": "2026-11-28T21:44:54.465053+00:00",
+    "last_failure": "2026-11-29T03:03:12.559786+00:00",
     "last_job_count": 37,
     "last_success": "2026-09-28T13:59:05.002996+00:00",
-    "runs": 341
+    "runs": 342
   },
   "Anchorage Digital": {
     "consecutive_failures": 0,
     "last_job_count": 19,
-    "last_success": "2026-11-28T21:44:51.595736+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.733995+00:00",
+    "runs": 342
   },
   "AngelList": {
     "consecutive_failures": 0,
     "last_job_count": 37,
-    "last_success": "2026-11-28T21:44:51.602247+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.856570+00:00",
+    "runs": 342
   },
   "Angi": {
     "consecutive_failures": 0,
     "last_job_count": 28,
-    "last_success": "2026-11-28T21:44:51.382866+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.320779+00:00",
+    "runs": 342
   },
   "Anthropic": {
     "consecutive_failures": 0,
@@ -119,133 +119,133 @@
     "runs": 491
   },
   "Anyscale": {
-    "consecutive_failures": 80,
+    "consecutive_failures": 81,
     "failure_alerted_at_run": 308,
     "last_error": "GET https://api.lever.co/v0/postings/anyscale failed after 3 attempts: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/anyscale?mode=json&limit=100",
-    "last_failure": "2026-11-28T21:44:54.942591+00:00",
+    "last_failure": "2026-11-29T03:03:13.220119+00:00",
     "last_job_count": 1,
     "last_success": "2026-11-01T23:37:48.338383+00:00",
-    "runs": 341
+    "runs": 342
   },
   "Apollo GraphQL": {
     "consecutive_failures": 0,
     "last_job_count": 8,
-    "last_success": "2026-11-28T21:44:51.590649+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.569346+00:00",
+    "runs": 342
   },
   "Applied Intuition": {
     "consecutive_failures": 0,
     "last_job_count": 330,
-    "last_success": "2026-11-28T21:44:52.056062+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.719870+00:00",
+    "runs": 342
   },
   "Arcadia": {
     "consecutive_failures": 0,
     "last_job_count": 14,
-    "last_success": "2026-11-28T21:45:00.304988+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.167499+00:00",
+    "runs": 342
   },
   "Arista Networks": {
     "consecutive_failures": 0,
     "last_job_count": 219,
-    "last_success": "2026-11-28T21:45:01.550237+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.711116+00:00",
+    "runs": 342
   },
   "Asana": {
     "consecutive_failures": 0,
     "last_job_count": 107,
-    "last_success": "2026-11-28T21:44:51.798365+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.946360+00:00",
+    "runs": 342
   },
   "Astranis": {
     "consecutive_failures": 0,
     "last_job_count": 163,
-    "last_success": "2026-11-28T21:44:51.907746+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.849233+00:00",
+    "runs": 342
   },
   "Astronomer": {
     "consecutive_failures": 0,
     "last_job_count": 22,
-    "last_success": "2026-11-28T21:44:51.719399+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.729096+00:00",
+    "runs": 342
   },
   "Attentive": {
     "consecutive_failures": 0,
     "last_job_count": 29,
-    "last_success": "2026-11-28T21:44:51.702556+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.969811+00:00",
+    "runs": 342
   },
   "Away": {
     "consecutive_failures": 0,
     "last_job_count": 26,
-    "last_success": "2026-11-28T21:44:51.808293+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.886145+00:00",
+    "runs": 342
   },
   "Axon": {
     "consecutive_failures": 0,
     "last_job_count": 458,
-    "last_success": "2026-11-28T21:45:05.034855+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:22.613939+00:00",
+    "runs": 331
   },
   "Belvedere Trading": {
     "consecutive_failures": 0,
     "last_job_count": 10,
-    "last_success": "2026-11-28T21:44:52.063285+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.225427+00:00",
+    "runs": 342
   },
   "Benchling": {
     "consecutive_failures": 0,
     "last_job_count": 61,
-    "last_success": "2026-11-28T21:44:51.928755+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.006845+00:00",
+    "runs": 342
   },
   "Betterment": {
     "consecutive_failures": 0,
     "last_job_count": 22,
-    "last_success": "2026-11-28T21:44:51.946386+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:09.984765+00:00",
+    "runs": 342
   },
   "Bill.com": {
     "consecutive_failures": 0,
     "last_job_count": 38,
-    "last_success": "2026-11-28T21:45:00.291515+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.499499+00:00",
+    "runs": 342
   },
   "Bird": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:44:51.931060+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.008393+00:00",
+    "runs": 342
   },
   "Block": {
     "consecutive_failures": 0,
     "last_job_count": 183,
-    "last_success": "2026-11-28T21:44:52.213240+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.225333+00:00",
+    "runs": 342
   },
   "Blue Cross Blue Shield of Arizona": {
     "consecutive_failures": 0,
     "last_job_count": 12,
-    "last_success": "2026-11-28T21:45:04.620145+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:22.102929+00:00",
+    "runs": 331
   },
   "Bolt": {
     "consecutive_failures": 0,
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:44:52.070262+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.048529+00:00",
+    "runs": 342
   },
   "Braintrust": {
     "consecutive_failures": 0,
     "last_job_count": 35,
-    "last_success": "2026-11-28T21:45:00.350447+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.624266+00:00",
+    "runs": 342
   },
   "Braze": {
     "consecutive_failures": 0,
     "last_job_count": 357,
-    "last_success": "2026-11-28T21:44:52.790182+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.585116+00:00",
+    "runs": 342
   },
   "Brex": {
     "consecutive_failures": 0,
@@ -256,68 +256,68 @@
   "Brilliant": {
     "consecutive_failures": 0,
     "last_job_count": 3,
-    "last_success": "2026-11-28T21:44:52.198567+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.379104+00:00",
+    "runs": 342
   },
   "Bugcrowd": {
     "consecutive_failures": 0,
     "last_job_count": 11,
-    "last_success": "2026-11-28T21:44:52.221191+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.202248+00:00",
+    "runs": 342
   },
   "Bungie": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:44:52.163178+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.148931+00:00",
+    "runs": 342
   },
   "CACI": {
     "consecutive_failures": 0,
     "last_job_count": 14,
-    "last_success": "2026-11-28T21:45:00.609395+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.868227+00:00",
+    "runs": 342
   },
   "Calm": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:44:52.181041+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.332872+00:00",
+    "runs": 342
   },
   "Canva": {
     "consecutive_failures": 0,
     "last_job_count": 33,
-    "last_success": "2026-11-28T21:45:00.708523+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.458017+00:00",
+    "runs": 342
   },
   "Carbon Health": {
-    "consecutive_failures": 138,
+    "consecutive_failures": 139,
     "failure_alerted_at_run": 340,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/carbon/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/carbon/jobs?content=true",
-    "last_failure": "2026-11-28T21:44:55.469792+00:00",
+    "last_failure": "2026-11-29T03:03:13.473511+00:00",
     "last_job_count": 12,
     "last_success": "2026-10-19T04:43:32.355591+00:00",
-    "runs": 341
+    "runs": 342
   },
   "Carta": {
     "consecutive_failures": 0,
     "last_job_count": 82,
-    "last_success": "2026-11-28T21:44:52.340912+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.633194+00:00",
+    "runs": 342
   },
   "Carvana": {
     "consecutive_failures": 0,
     "last_job_count": 1552,
-    "last_success": "2026-11-28T21:45:05.903556+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:24.677882+00:00",
+    "runs": 331
   },
   "Cedar": {
-    "consecutive_failures": 25,
+    "consecutive_failures": 26,
     "failure_alerted_at_run": 318,
     "last_error": "GET https://api.ashbyhq.com/posting-api/job-board/cedar failed after 3 attempts: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cedar?includeCompensation=true",
-    "last_failure": "2026-11-28T21:44:55.486918+00:00",
+    "last_failure": "2026-11-29T03:03:13.313858+00:00",
     "last_job_count": 1,
     "last_success": "2026-11-19T10:23:23.261202+00:00",
-    "runs": 341
+    "runs": 342
   },
   "Cerebras": {
     "consecutive_failures": 0,
@@ -328,64 +328,64 @@
   "Chainguard": {
     "consecutive_failures": 0,
     "last_job_count": 104,
-    "last_success": "2026-11-28T21:44:52.402690+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.691117+00:00",
+    "runs": 342
   },
   "Change Healthcare": {
     "consecutive_failures": 0,
     "last_job_count": 3,
-    "last_success": "2026-11-28T21:45:00.617507+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.229336+00:00",
+    "runs": 342
   },
   "Character AI": {
     "consecutive_failures": 0,
     "last_job_count": 13,
-    "last_success": "2026-11-28T21:44:52.275514+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.590184+00:00",
+    "runs": 342
   },
   "Charles Schwab": {
     "consecutive_failures": 0,
     "last_job_count": 3,
-    "last_success": "2026-11-28T21:45:00.765983+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.226395+00:00",
+    "runs": 342
   },
   "Chime": {
     "consecutive_failures": 0,
     "last_job_count": 76,
-    "last_success": "2026-11-28T21:44:52.476275+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.782402+00:00",
+    "runs": 342
   },
   "Circle": {
     "consecutive_failures": 0,
     "last_job_count": 4,
-    "last_success": "2026-11-28T21:45:00.664955+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.192445+00:00",
+    "runs": 342
   },
   "CircleCI": {
     "consecutive_failures": 0,
     "last_job_count": 15,
-    "last_success": "2026-11-28T21:44:52.489954+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.705444+00:00",
+    "runs": 342
   },
   "Clearway Energy": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:45:04.577000+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:22.742539+00:00",
+    "runs": 331
   },
   "Clerk": {
     "consecutive_failures": 0,
     "last_job_count": 2,
-    "last_success": "2026-11-28T21:44:52.478807+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.713572+00:00",
+    "runs": 342
   },
   "ClickHouse": {
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/clickhouse/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/clickhouse/jobs?content=true",
     "last_failure": "2026-09-03T12:50:31.746521+00:00",
     "last_job_count": 210,
-    "last_success": "2026-11-28T21:45:00.873085+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.332444+00:00",
+    "runs": 342
   },
   "Cloudflare": {
     "consecutive_failures": 0,
@@ -396,14 +396,14 @@
   "Cloudinary": {
     "consecutive_failures": 0,
     "last_job_count": 9,
-    "last_success": "2026-11-28T21:44:52.794485+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.867026+00:00",
+    "runs": 342
   },
   "Cohere": {
     "consecutive_failures": 0,
     "last_job_count": 121,
-    "last_success": "2026-11-28T21:44:52.873186+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.850783+00:00",
+    "runs": 342
   },
   "Coinbase": {
     "consecutive_failures": 0,
@@ -414,44 +414,44 @@
   "Column": {
     "consecutive_failures": 0,
     "last_job_count": 23,
-    "last_success": "2026-11-28T21:44:52.802997+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.793759+00:00",
+    "runs": 342
   },
   "Confluent": {
     "consecutive_failures": 0,
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:44:52.859352+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.852796+00:00",
+    "runs": 342
   },
   "Contentful": {
     "consecutive_failures": 0,
     "last_job_count": 49,
-    "last_success": "2026-11-28T21:44:52.926833+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.976245+00:00",
+    "runs": 342
   },
   "Coupa": {
     "consecutive_failures": 0,
     "last_job_count": 41,
-    "last_success": "2026-11-28T21:45:01.011644+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.842854+00:00",
+    "runs": 342
   },
   "Coursera": {
     "consecutive_failures": 0,
     "last_job_count": 34,
-    "last_success": "2026-11-28T21:44:52.895052+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.932146+00:00",
+    "runs": 342
   },
   "Customer.io": {
     "consecutive_failures": 0,
     "last_job_count": 22,
-    "last_success": "2026-11-28T21:44:52.959261+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.947152+00:00",
+    "runs": 342
   },
   "Dashlane": {
     "consecutive_failures": 0,
     "last_job_count": 13,
-    "last_success": "2026-11-28T21:44:52.971371+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.020335+00:00",
+    "runs": 342
   },
   "Databricks": {
     "consecutive_failures": 0,
@@ -468,14 +468,14 @@
   "Deel": {
     "consecutive_failures": 0,
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:44:52.972156+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:10.996630+00:00",
+    "runs": 342
   },
   "Devoted Health": {
     "consecutive_failures": 0,
     "last_job_count": 2,
-    "last_success": "2026-11-28T21:45:00.959087+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.414867+00:00",
+    "runs": 342
   },
   "Discord": {
     "consecutive_failures": 0,
@@ -486,62 +486,62 @@
   "Disney": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:45:00.864804+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.404390+00:00",
+    "runs": 342
   },
   "Docker": {
     "consecutive_failures": 0,
     "last_job_count": 47,
-    "last_success": "2026-11-28T21:44:53.131118+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.074649+00:00",
+    "runs": 342
   },
   "Doximity": {
     "consecutive_failures": 0,
     "last_job_count": 11,
-    "last_success": "2026-11-28T21:44:53.044834+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.083423+00:00",
+    "runs": 342
   },
   "Drata": {
     "consecutive_failures": 0,
     "last_job_count": 23,
-    "last_success": "2026-11-28T21:44:53.030324+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.094593+00:00",
+    "runs": 342
   },
   "Dropbox": {
     "consecutive_failures": 0,
     "last_job_count": 51,
-    "last_success": "2026-11-28T21:44:53.099331+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.212989+00:00",
+    "runs": 342
   },
   "Duolingo": {
     "consecutive_failures": 0,
     "last_job_count": 54,
-    "last_success": "2026-11-28T21:44:53.160142+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.247078+00:00",
+    "runs": 342
   },
   "Elastic": {
     "consecutive_failures": 0,
     "last_job_count": 376,
-    "last_success": "2026-11-28T21:44:53.685672+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.665393+00:00",
+    "runs": 342
   },
   "Epic Games": {
     "consecutive_failures": 0,
     "last_job_count": 138,
-    "last_success": "2026-11-28T21:44:53.267927+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.784660+00:00",
+    "runs": 342
   },
   "Faire": {
     "consecutive_failures": 0,
     "last_job_count": 71,
-    "last_success": "2026-11-28T21:45:01.004125+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.526680+00:00",
+    "runs": 342
   },
   "Fastly": {
     "consecutive_failures": 0,
     "last_job_count": 51,
-    "last_success": "2026-11-28T21:44:53.349776+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.717429+00:00",
+    "runs": 342
   },
   "Figma": {
     "consecutive_failures": 0,
@@ -552,175 +552,175 @@
   "Figure AI": {
     "consecutive_failures": 0,
     "last_job_count": 101,
-    "last_success": "2026-11-28T21:44:53.301590+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.817127+00:00",
+    "runs": 342
   },
   "Fivetran": {
     "consecutive_failures": 0,
     "last_job_count": 200,
-    "last_success": "2026-11-28T21:44:54.022410+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.069961+00:00",
+    "runs": 342
   },
   "Flatiron Health": {
     "consecutive_failures": 0,
     "last_job_count": 22,
-    "last_success": "2026-11-28T21:44:53.611353+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.872469+00:00",
+    "runs": 342
   },
   "Flexport": {
     "consecutive_failures": 0,
     "last_job_count": 207,
-    "last_success": "2026-11-28T21:44:53.816147+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.235950+00:00",
+    "runs": 342
   },
   "Forward": {
     "consecutive_failures": 0,
     "last_job_count": 2,
-    "last_success": "2026-11-28T21:44:53.743203+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:11.960841+00:00",
+    "runs": 342
   },
   "FourKites": {
     "consecutive_failures": 0,
     "last_job_count": 11,
-    "last_success": "2026-11-28T21:44:53.824139+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.078591+00:00",
+    "runs": 342
   },
   "Fox Corporation": {
     "consecutive_failures": 0,
     "last_job_count": 9,
-    "last_success": "2026-11-28T21:45:00.956244+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.481923+00:00",
+    "runs": 342
   },
   "Galaxy i Technologies": {
     "consecutive_failures": 0,
     "last_job_count": 3,
-    "last_success": "2026-11-28T21:45:04.856467+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:23.115343+00:00",
+    "runs": 331
   },
   "Geico": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:45:01.240657+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.667792+00:00",
+    "runs": 342
   },
   "Gemini": {
     "consecutive_failures": 0,
     "last_job_count": 22,
-    "last_success": "2026-11-28T21:44:54.043008+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.251128+00:00",
+    "runs": 342
   },
   "Gen Digital": {
     "consecutive_failures": 0,
     "last_job_count": 88,
-    "last_success": "2026-11-28T21:45:05.103482+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:23.722137+00:00",
+    "runs": 331
   },
   "General Dynamics": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:45:01.035576+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.573796+00:00",
+    "runs": 342
   },
   "Ghost": {
     "consecutive_failures": 0,
     "last_job_count": 5,
-    "last_success": "2026-11-28T21:44:53.925536+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.205409+00:00",
+    "runs": 342
   },
   "Ginkgo Bioworks": {
     "consecutive_failures": 0,
     "last_job_count": 16,
-    "last_success": "2026-11-28T21:44:54.039938+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.317192+00:00",
+    "runs": 342
   },
   "GitLab": {
     "consecutive_failures": 0,
     "last_job_count": 244,
-    "last_success": "2026-11-28T21:44:54.304050+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.580144+00:00",
+    "runs": 342
   },
   "Glossier": {
     "consecutive_failures": 0,
     "last_job_count": 16,
-    "last_success": "2026-11-28T21:44:54.118432+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.328614+00:00",
+    "runs": 342
   },
   "GoDaddy": {
     "consecutive_failures": 0,
     "last_job_count": 28,
-    "last_success": "2026-11-28T21:45:05.075789+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:23.753336+00:00",
+    "runs": 331
   },
   "GoFundMe": {
     "consecutive_failures": 0,
     "last_job_count": 25,
-    "last_success": "2026-11-28T21:44:54.137174+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.401233+00:00",
+    "runs": 342
   },
   "Gopuff": {
     "consecutive_failures": 0,
     "last_job_count": 100,
-    "last_success": "2026-11-28T21:45:01.262824+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.957041+00:00",
+    "runs": 342
   },
   "Grafana Labs": {
     "consecutive_failures": 0,
     "last_job_count": 137,
-    "last_success": "2026-11-28T21:44:54.415949+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.791828+00:00",
+    "runs": 342
   },
   "Gusto": {
     "consecutive_failures": 0,
     "last_job_count": 85,
-    "last_success": "2026-11-28T21:44:54.469670+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.647087+00:00",
+    "runs": 342
   },
   "HackerOne": {
     "consecutive_failures": 0,
     "last_job_count": 13,
-    "last_success": "2026-11-28T21:44:54.313017+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.657351+00:00",
+    "runs": 342
   },
   "Headway": {
     "consecutive_failures": 0,
     "last_job_count": 87,
-    "last_success": "2026-11-28T21:44:54.511286+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.699303+00:00",
+    "runs": 342
   },
   "Hex": {
     "consecutive_failures": 0,
     "last_error": "GET https://api.ashbyhq.com/posting-api/job-board/hex failed after 3 attempts: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/hex?includeCompensation=true",
     "last_failure": "2026-09-18T16:25:53.518385+00:00",
     "last_job_count": 45,
-    "last_success": "2026-11-28T21:44:54.526453+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.809457+00:00",
+    "runs": 342
   },
   "Hightouch": {
-    "consecutive_failures": 205,
+    "consecutive_failures": 206,
     "failure_alerted_at_run": 318,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/hightouch/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/hightouch/jobs?content=true",
-    "last_failure": "2026-11-28T21:44:57.650419+00:00",
+    "last_failure": "2026-11-29T03:03:15.932508+00:00",
     "last_job_count": 82,
     "last_success": "2026-10-02T19:20:58.354034+00:00",
-    "runs": 341
+    "runs": 342
   },
   "Hims and Hers": {
     "consecutive_failures": 0,
     "last_job_count": 140,
-    "last_success": "2026-11-28T21:44:54.681058+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.875529+00:00",
+    "runs": 342
   },
   "Hinge Health": {
     "consecutive_failures": 0,
     "last_job_count": 83,
-    "last_success": "2026-11-28T21:44:54.733425+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.937823+00:00",
+    "runs": 342
   },
   "Hopper": {
     "consecutive_failures": 0,
     "last_job_count": 33,
-    "last_success": "2026-11-28T21:44:54.604547+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.899298+00:00",
+    "runs": 342
   },
   "IMC Trading": {
     "consecutive_failures": 0,
@@ -731,47 +731,47 @@
   "Improbable": {
     "consecutive_failures": 0,
     "last_job_count": 4,
-    "last_success": "2026-11-28T21:44:54.683093+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.940508+00:00",
+    "runs": 342
   },
   "Included Health": {
     "consecutive_failures": 0,
     "last_job_count": 42,
-    "last_success": "2026-11-28T21:44:55.012822+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.411688+00:00",
+    "runs": 342
   },
   "Inflection AI": {
     "consecutive_failures": 0,
     "last_job_count": 4,
-    "last_success": "2026-11-28T21:44:54.753712+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.002911+00:00",
+    "runs": 342
   },
   "Insitro": {
     "consecutive_failures": 0,
     "last_job_count": 12,
-    "last_success": "2026-11-28T21:44:54.748161+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:12.975237+00:00",
+    "runs": 342
   },
   "Instacart": {
     "consecutive_failures": 0,
     "last_job_count": 97,
-    "last_success": "2026-11-28T21:44:54.879680+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.115488+00:00",
+    "runs": 342
   },
   "Iterable": {
-    "consecutive_failures": 49,
+    "consecutive_failures": 50,
     "failure_alerted_at_run": 339,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/iterable/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/iterable/jobs?content=true",
-    "last_failure": "2026-11-28T21:44:58.067408+00:00",
+    "last_failure": "2026-11-29T03:03:16.474001+00:00",
     "last_job_count": 0,
     "last_success": "2026-11-11T09:28:09.497126+00:00",
-    "runs": 341
+    "runs": 342
   },
   "JFrog": {
     "consecutive_failures": 0,
     "last_job_count": 82,
-    "last_success": "2026-11-28T21:44:54.907577+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.220208+00:00",
+    "runs": 342
   },
   "Jane Street": {
     "consecutive_failures": 0,
@@ -788,97 +788,97 @@
   "Justworks": {
     "consecutive_failures": 0,
     "last_job_count": 100,
-    "last_success": "2026-11-28T21:44:55.100092+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.405833+00:00",
+    "runs": 342
   },
   "Kayak": {
-    "consecutive_failures": 71,
+    "consecutive_failures": 72,
     "failure_alerted_at_run": 317,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/kayak/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/kayak/jobs?content=true",
-    "last_failure": "2026-11-28T21:44:58.252906+00:00",
+    "last_failure": "2026-11-29T03:03:16.569724+00:00",
     "last_job_count": 0,
     "last_success": "2026-11-04T23:41:24.794010+00:00",
-    "runs": 341
+    "runs": 342
   },
   "Khan Academy": {
     "consecutive_failures": 0,
     "last_job_count": 5,
-    "last_success": "2026-11-28T21:44:55.025276+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.436192+00:00",
+    "runs": 342
   },
   "Kickstarter": {
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/kickstarter/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/kickstarter/jobs?content=true",
     "last_failure": "2026-09-22T11:41:42.447629+00:00",
     "last_job_count": 5,
-    "last_success": "2026-11-28T21:44:55.141864+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.466493+00:00",
+    "runs": 342
   },
   "Klaviyo": {
     "consecutive_failures": 0,
     "last_job_count": 124,
-    "last_success": "2026-11-28T21:44:55.301431+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.630007+00:00",
+    "runs": 342
   },
   "Knock": {
     "consecutive_failures": 0,
     "last_job_count": 3,
-    "last_success": "2026-11-28T21:44:55.176442+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.496579+00:00",
+    "runs": 342
   },
   "Komodo Health": {
     "consecutive_failures": 0,
     "last_job_count": 22,
-    "last_success": "2026-11-28T21:44:55.319049+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.648799+00:00",
+    "runs": 342
   },
   "Kong": {
     "consecutive_failures": 0,
     "last_job_count": 121,
-    "last_success": "2026-11-28T21:44:55.358025+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.683509+00:00",
+    "runs": 342
   },
   "Kraken": {
     "consecutive_failures": 0,
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:44:55.605610+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.842813+00:00",
+    "runs": 342
   },
   "LangChain": {
     "consecutive_failures": 0,
     "last_job_count": 100,
-    "last_success": "2026-11-28T21:44:55.446567+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.737509+00:00",
+    "runs": 342
   },
   "LastPass": {
     "consecutive_failures": 0,
     "last_job_count": 14,
-    "last_success": "2026-11-28T21:44:55.456164+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.749598+00:00",
+    "runs": 342
   },
   "LaunchDarkly": {
     "consecutive_failures": 0,
     "last_job_count": 35,
-    "last_success": "2026-11-28T21:44:55.579288+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.777124+00:00",
+    "runs": 342
   },
   "Life360": {
     "consecutive_failures": 0,
     "last_job_count": 31,
-    "last_success": "2026-11-28T21:44:55.558402+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.842840+00:00",
+    "runs": 342
   },
   "Lithic": {
     "consecutive_failures": 0,
     "last_job_count": 13,
-    "last_success": "2026-11-28T21:44:55.586884+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.850283+00:00",
+    "runs": 342
   },
   "Lucid Motors": {
     "consecutive_failures": 0,
     "last_job_count": 521,
-    "last_success": "2026-11-28T21:44:56.456922+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.714061+00:00",
+    "runs": 342
   },
   "Lyft": {
     "consecutive_failures": 0,
@@ -889,14 +889,14 @@
   "Lyra Health": {
     "consecutive_failures": 0,
     "last_job_count": 100,
-    "last_success": "2026-11-28T21:44:56.457131+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.506211+00:00",
+    "runs": 342
   },
   "M3BI": {
     "consecutive_failures": 0,
     "last_job_count": 6,
-    "last_success": "2026-11-28T21:45:05.317097+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:23.864933+00:00",
+    "runs": 331
   },
   "Marqeta": {
     "consecutive_failures": 11,
@@ -908,77 +908,77 @@
   "MasterClass": {
     "consecutive_failures": 0,
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:44:55.655577+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.907854+00:00",
+    "runs": 342
   },
   "Match Group": {
     "consecutive_failures": 0,
     "last_job_count": 73,
-    "last_success": "2026-11-28T21:45:01.319251+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:23.597530+00:00",
+    "runs": 342
   },
   "Material Security": {
     "consecutive_failures": 0,
     "last_job_count": 6,
-    "last_success": "2026-11-28T21:44:55.633593+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.950316+00:00",
+    "runs": 342
   },
   "Medium": {
     "consecutive_failures": 0,
     "last_job_count": 2,
-    "last_success": "2026-11-28T21:44:55.675109+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.918347+00:00",
+    "runs": 342
   },
   "Mercury": {
     "consecutive_failures": 0,
     "last_job_count": 67,
-    "last_success": "2026-11-28T21:44:55.780715+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.018691+00:00",
+    "runs": 342
   },
   "MetLife": {
-    "consecutive_failures": 45,
+    "consecutive_failures": 46,
     "failure_alerted_at_run": 298,
     "last_error": "GET https://api.lever.co/v0/postings/metlife failed after 3 attempts: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/metlife?mode=json&limit=100",
-    "last_failure": "2026-11-28T21:45:04.974935+00:00",
+    "last_failure": "2026-11-29T03:03:23.621070+00:00",
     "last_job_count": 39,
     "last_success": "2026-11-12T18:20:37.947435+00:00",
-    "runs": 341
+    "runs": 342
   },
   "Microchip Technology": {
     "consecutive_failures": 0,
     "last_job_count": 9,
-    "last_success": "2026-11-28T21:45:01.550204+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.182401+00:00",
+    "runs": 342
   },
   "Middesk": {
     "consecutive_failures": 0,
     "last_job_count": 17,
-    "last_success": "2026-11-28T21:44:55.793586+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.964100+00:00",
+    "runs": 342
   },
   "Miro": {
     "consecutive_failures": 0,
     "last_job_count": 12,
-    "last_success": "2026-11-28T21:44:55.787686+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:13.987905+00:00",
+    "runs": 342
   },
   "Mixpanel": {
     "consecutive_failures": 0,
     "last_job_count": 41,
-    "last_success": "2026-11-28T21:44:56.411821+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.072633+00:00",
+    "runs": 342
   },
   "Modal": {
     "consecutive_failures": 0,
     "last_job_count": 53,
-    "last_success": "2026-11-28T21:44:56.322490+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.091301+00:00",
+    "runs": 342
   },
   "Modern Treasury": {
     "consecutive_failures": 0,
     "last_job_count": 6,
-    "last_success": "2026-11-28T21:44:56.003662+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.076506+00:00",
+    "runs": 342
   },
   "MongoDB": {
     "consecutive_failures": 0,
@@ -989,14 +989,14 @@
   "Motive": {
     "consecutive_failures": 0,
     "last_job_count": 3,
-    "last_success": "2026-11-28T21:44:56.162901+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.180076+00:00",
+    "runs": 342
   },
   "Mux": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:44:56.283203+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.207862+00:00",
+    "runs": 342
   },
   "NVIDIA": {
     "consecutive_failures": 0,
@@ -1009,68 +1009,68 @@
   "Natera": {
     "consecutive_failures": 0,
     "last_job_count": 218,
-    "last_success": "2026-11-28T21:45:01.547634+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.227888+00:00",
+    "runs": 342
   },
   "Neo4j": {
     "consecutive_failures": 0,
     "last_job_count": 59,
-    "last_success": "2026-11-28T21:44:56.508045+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.770762+00:00",
+    "runs": 342
   },
   "Neon": {
     "consecutive_failures": 0,
     "last_job_count": 9,
-    "last_success": "2026-11-28T21:44:56.632085+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.607448+00:00",
+    "runs": 342
   },
   "Netlify": {
     "consecutive_failures": 0,
     "last_job_count": 5,
-    "last_success": "2026-11-28T21:44:56.522872+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.365285+00:00",
+    "runs": 342
   },
   "Netskope": {
     "consecutive_failures": 0,
     "last_job_count": 123,
-    "last_success": "2026-11-28T21:44:56.628893+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.874050+00:00",
+    "runs": 342
   },
   "New Relic": {
     "consecutive_failures": 0,
     "last_job_count": 42,
-    "last_success": "2026-11-28T21:44:56.564783+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.793898+00:00",
+    "runs": 342
   },
   "Nextdoor": {
     "consecutive_failures": 0,
     "last_job_count": 24,
-    "last_success": "2026-11-28T21:44:56.649512+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.811700+00:00",
+    "runs": 342
   },
   "Nextiva": {
     "consecutive_failures": 0,
     "last_job_count": 18,
-    "last_success": "2026-11-28T21:45:05.135222+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:23.788491+00:00",
+    "runs": 331
   },
   "Niantic": {
     "consecutive_failures": 0,
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:44:56.731691+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.811736+00:00",
+    "runs": 342
   },
   "Northwestern Mutual": {
     "consecutive_failures": 0,
     "last_job_count": 69,
-    "last_success": "2026-11-28T21:45:01.582528+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.284168+00:00",
+    "runs": 342
   },
   "Notable Health": {
     "consecutive_failures": 0,
     "last_job_count": 9,
-    "last_success": "2026-11-28T21:44:56.636692+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.883427+00:00",
+    "runs": 342
   },
   "Notion": {
     "consecutive_failures": 0,
@@ -1083,8 +1083,8 @@
   "Nubank": {
     "consecutive_failures": 0,
     "last_job_count": 108,
-    "last_success": "2026-11-28T21:44:56.775653+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.976811+00:00",
+    "runs": 342
   },
   "Nuro": {
     "consecutive_failures": 0,
@@ -1095,14 +1095,14 @@
   "Nylas": {
     "consecutive_failures": 0,
     "last_job_count": 3,
-    "last_success": "2026-11-28T21:44:56.777794+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.895637+00:00",
+    "runs": 342
   },
   "Okta": {
     "consecutive_failures": 0,
     "last_job_count": 360,
-    "last_success": "2026-11-28T21:44:57.235093+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.267470+00:00",
+    "runs": 342
   },
   "Old Mission Capital": {
     "consecutive_failures": 199,
@@ -1116,8 +1116,8 @@
   "Olo": {
     "consecutive_failures": 0,
     "last_job_count": 18,
-    "last_success": "2026-11-28T21:45:04.252367+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.528859+00:00",
+    "runs": 342
   },
   "OpenAI": {
     "consecutive_failures": 0,
@@ -1128,32 +1128,32 @@
   "Optiver": {
     "consecutive_failures": 0,
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:44:56.718204+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.965334+00:00",
+    "runs": 342
   },
   "Orca Security": {
     "consecutive_failures": 0,
     "last_job_count": 13,
-    "last_success": "2026-11-28T21:44:56.795567+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:14.984785+00:00",
+    "runs": 342
   },
   "Oscar Health": {
     "consecutive_failures": 0,
     "last_job_count": 178,
-    "last_success": "2026-11-28T21:44:56.916753+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.471862+00:00",
+    "runs": 342
   },
   "Oura": {
     "consecutive_failures": 0,
     "last_job_count": 100,
-    "last_success": "2026-11-28T21:44:57.021432+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.383471+00:00",
+    "runs": 342
   },
   "PagerDuty": {
     "consecutive_failures": 0,
     "last_job_count": 49,
-    "last_success": "2026-11-28T21:44:56.969466+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.314656+00:00",
+    "runs": 342
   },
   "Palantir": {
     "consecutive_failures": 0,
@@ -1166,62 +1166,62 @@
   "Paradox": {
     "consecutive_failures": 0,
     "last_job_count": 9,
-    "last_success": "2026-11-28T21:45:05.238542+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:23.818194+00:00",
+    "runs": 331
   },
   "Patreon": {
     "consecutive_failures": 0,
     "last_job_count": 21,
-    "last_success": "2026-11-28T21:44:56.928434+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.327538+00:00",
+    "runs": 342
   },
   "Peloton": {
     "consecutive_failures": 0,
     "last_job_count": 40,
-    "last_success": "2026-11-28T21:44:57.267315+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.514413+00:00",
+    "runs": 342
   },
   "Perplexity": {
     "consecutive_failures": 0,
     "last_job_count": 150,
-    "last_success": "2026-11-28T21:44:57.297160+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.544208+00:00",
+    "runs": 342
   },
   "Persona": {
     "consecutive_failures": 0,
     "last_job_count": 13,
-    "last_success": "2026-11-28T21:44:57.198813+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.479553+00:00",
+    "runs": 342
   },
   "Pinecone": {
     "consecutive_failures": 0,
     "last_job_count": 8,
-    "last_success": "2026-11-28T21:44:57.223534+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.548015+00:00",
+    "runs": 342
   },
   "Pinterest": {
     "consecutive_failures": 0,
-    "last_job_count": 165,
-    "last_success": "2026-11-28T21:44:57.416032+00:00",
-    "runs": 341
+    "last_job_count": 164,
+    "last_success": "2026-11-29T03:03:15.763576+00:00",
+    "runs": 342
   },
   "Plaid": {
     "consecutive_failures": 0,
     "last_job_count": 144,
-    "last_success": "2026-11-28T21:44:57.564343+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.664573+00:00",
+    "runs": 342
   },
   "Planet Labs": {
     "consecutive_failures": 0,
     "last_job_count": 102,
-    "last_success": "2026-11-28T21:44:57.503072+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.861639+00:00",
+    "runs": 342
   },
   "PlanetScale": {
     "consecutive_failures": 0,
     "last_job_count": 7,
-    "last_success": "2026-11-28T21:44:57.419724+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.608145+00:00",
+    "runs": 342
   },
   "Point72": {
     "consecutive_failures": 0,
@@ -1232,8 +1232,8 @@
   "Poshmark": {
     "consecutive_failures": 0,
     "last_job_count": 21,
-    "last_success": "2026-11-28T21:45:01.603959+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.276990+00:00",
+    "runs": 342
   },
   "Postman": {
     "consecutive_failures": 401,
@@ -1247,101 +1247,101 @@
   "Postscript": {
     "consecutive_failures": 0,
     "last_job_count": 7,
-    "last_success": "2026-11-28T21:44:57.416100+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.754128+00:00",
+    "runs": 342
   },
   "Prefect": {
     "consecutive_failures": 0,
     "last_job_count": 5,
-    "last_success": "2026-11-28T21:44:57.567858+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.768070+00:00",
+    "runs": 342
   },
   "Prisma": {
-    "consecutive_failures": 73,
+    "consecutive_failures": 74,
     "failure_alerted_at_run": 315,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/prisma/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/prisma/jobs?content=true",
-    "last_failure": "2026-11-28T21:45:00.714906+00:00",
+    "last_failure": "2026-11-29T03:03:19.127851+00:00",
     "last_job_count": 0,
     "last_success": "2026-11-04T06:26:25.214734+00:00",
-    "runs": 341
+    "runs": 342
   },
   "Pure Storage": {
     "consecutive_failures": 0,
     "last_job_count": 401,
-    "last_success": "2026-11-28T21:45:02.139876+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.783576+00:00",
+    "runs": 342
   },
   "Qualtrics": {
     "consecutive_failures": 0,
     "last_job_count": 177,
-    "last_success": "2026-11-28T21:45:01.914737+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.524302+00:00",
+    "runs": 342
   },
   "Railway": {
     "consecutive_failures": 0,
     "last_job_count": 7,
-    "last_success": "2026-11-28T21:44:57.586300+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.866044+00:00",
+    "runs": 342
   },
   "Ramp": {
     "consecutive_failures": 0,
     "last_job_count": 183,
-    "last_success": "2026-11-28T21:44:57.837753+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.058093+00:00",
+    "runs": 342
   },
   "Rec Room": {
     "consecutive_failures": 0,
     "last_job_count": 12,
-    "last_success": "2026-11-28T21:44:57.621204+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.967223+00:00",
+    "runs": 342
   },
   "Reddit": {
     "consecutive_failures": 0,
     "last_job_count": 149,
-    "last_success": "2026-11-28T21:44:57.760320+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.184289+00:00",
+    "runs": 342
   },
   "Redis": {
     "consecutive_failures": 0,
     "last_job_count": 29,
-    "last_success": "2026-11-28T21:44:57.645256+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.982847+00:00",
+    "runs": 342
   },
   "Relativity Space": {
     "consecutive_failures": 0,
     "last_job_count": 405,
-    "last_success": "2026-11-28T21:44:58.184013+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.650637+00:00",
+    "runs": 342
   },
   "Render": {
     "consecutive_failures": 0,
     "last_job_count": 39,
-    "last_success": "2026-11-28T21:44:57.860309+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.080100+00:00",
+    "runs": 342
   },
   "Resend": {
     "consecutive_failures": 0,
     "last_job_count": 11,
-    "last_success": "2026-11-28T21:44:57.841681+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.123854+00:00",
+    "runs": 342
   },
   "Riot Games": {
     "consecutive_failures": 0,
     "last_job_count": 198,
-    "last_success": "2026-11-28T21:44:58.395539+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.437661+00:00",
+    "runs": 342
   },
   "Ripple": {
     "consecutive_failures": 0,
     "last_job_count": 106,
-    "last_success": "2026-11-28T21:44:58.280643+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.796055+00:00",
+    "runs": 342
   },
   "Ro": {
     "consecutive_failures": 0,
     "last_job_count": 54,
-    "last_success": "2026-11-28T21:44:58.204168+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.671404+00:00",
+    "runs": 342
   },
   "Robinhood": {
     "consecutive_failures": 0,
@@ -1358,26 +1358,26 @@
   "Rocket Lab": {
     "consecutive_failures": 0,
     "last_job_count": 556,
-    "last_success": "2026-11-28T21:44:59.130886+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.160827+00:00",
+    "runs": 342
   },
   "Roku": {
     "consecutive_failures": 0,
     "last_job_count": 88,
-    "last_success": "2026-11-28T21:45:01.789429+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.914460+00:00",
+    "runs": 342
   },
   "Roofstock": {
     "consecutive_failures": 0,
     "last_job_count": 10,
-    "last_success": "2026-11-28T21:44:58.190247+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.656067+00:00",
+    "runs": 342
   },
   "Runway": {
     "consecutive_failures": 0,
     "last_job_count": 3,
-    "last_success": "2026-11-28T21:44:58.315363+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.658980+00:00",
+    "runs": 342
   },
   "Salesforce": {
     "consecutive_failures": 0,
@@ -1396,41 +1396,41 @@
   "Sanity": {
     "consecutive_failures": 0,
     "last_job_count": 32,
-    "last_success": "2026-11-28T21:44:58.297143+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.707193+00:00",
+    "runs": 342
   },
   "Sardine": {
     "consecutive_failures": 0,
     "last_job_count": 40,
-    "last_success": "2026-11-28T21:44:58.311994+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.723972+00:00",
+    "runs": 342
   },
   "Scale AI": {
     "consecutive_failures": 0,
     "last_job_count": 158,
-    "last_success": "2026-11-28T21:44:58.519579+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.922977+00:00",
+    "runs": 342
   },
   "Scopely": {
     "consecutive_failures": 0,
     "last_job_count": 165,
-    "last_success": "2026-11-28T21:44:58.610172+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.014111+00:00",
+    "runs": 342
   },
   "SeatGeek": {
     "consecutive_failures": 0,
     "last_job_count": 38,
-    "last_success": "2026-11-28T21:44:58.422212+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:16.816410+00:00",
+    "runs": 342
   },
   "Secureframe": {
-    "consecutive_failures": 11,
+    "consecutive_failures": 12,
     "failure_alerted_at_run": 332,
     "last_error": "GET https://api.lever.co/v0/postings/secureframe failed after 3 attempts: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/secureframe?mode=json&limit=100",
-    "last_failure": "2026-11-28T21:45:02.074414+00:00",
+    "last_failure": "2026-11-29T03:03:20.540391+00:00",
     "last_job_count": 15,
     "last_success": "2026-11-24T14:54:10.842591+00:00",
-    "runs": 341
+    "runs": 342
   },
   "Sentry": {
     "consecutive_failures": 0,
@@ -1441,14 +1441,14 @@
   "ServiceNow": {
     "consecutive_failures": 0,
     "last_job_count": 968,
-    "last_success": "2026-11-28T21:45:08.079515+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:26.615208+00:00",
+    "runs": 342
   },
   "Shield AI": {
     "consecutive_failures": 0,
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:44:58.521220+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.596986+00:00",
+    "runs": 342
   },
   "Sigma Computing": {
     "consecutive_failures": 0,
@@ -1459,32 +1459,32 @@
   "SimpliSafe": {
     "consecutive_failures": 0,
     "last_job_count": 48,
-    "last_success": "2026-11-28T21:44:58.655750+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.044796+00:00",
+    "runs": 342
   },
   "SingleStore": {
     "consecutive_failures": 0,
     "last_job_count": 41,
-    "last_success": "2026-11-28T21:44:58.626517+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.063927+00:00",
+    "runs": 342
   },
   "Skydio": {
     "consecutive_failures": 0,
     "last_job_count": 186,
-    "last_success": "2026-11-28T21:44:59.290824+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.194929+00:00",
+    "runs": 342
   },
   "SmartRent": {
     "consecutive_failures": 0,
     "last_job_count": 8,
-    "last_success": "2026-11-28T21:45:05.182861+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:23.823606+00:00",
+    "runs": 331
   },
   "Smartsheet": {
     "consecutive_failures": 0,
     "last_job_count": 79,
-    "last_success": "2026-11-28T21:45:02.181801+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.834677+00:00",
+    "runs": 342
   },
   "Snowflake": {
     "consecutive_failures": 0,
@@ -1497,38 +1497,38 @@
     "last_error": "GET https://api.ashbyhq.com/posting-api/job-board/snyk failed after 3 attempts: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/snyk?includeCompensation=true",
     "last_failure": "2026-09-30T12:37:45.748648+00:00",
     "last_job_count": 35,
-    "last_success": "2026-11-28T21:44:58.665467+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.102725+00:00",
+    "runs": 342
   },
   "SoFi": {
     "consecutive_failures": 0,
     "last_job_count": 57,
-    "last_success": "2026-11-28T21:44:59.188266+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.244385+00:00",
+    "runs": 342
   },
   "Socket": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:44:58.746826+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.121517+00:00",
+    "runs": 342
   },
   "SpaceX": {
     "consecutive_failures": 0,
     "last_job_count": 2891,
-    "last_success": "2026-11-28T21:45:04.486752+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:23.678264+00:00",
+    "runs": 342
   },
   "Splice": {
     "consecutive_failures": 0,
     "last_job_count": 3,
-    "last_success": "2026-11-28T21:44:58.787062+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.198026+00:00",
+    "runs": 342
   },
   "Spotify": {
     "consecutive_failures": 0,
     "last_job_count": 98,
-    "last_success": "2026-11-28T21:44:59.149635+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.695913+00:00",
+    "runs": 342
   },
   "Spring Health": {
     "consecutive_failures": 28,
@@ -1546,20 +1546,20 @@
   "StarTree": {
     "consecutive_failures": 0,
     "last_job_count": 5,
-    "last_success": "2026-11-28T21:44:58.874657+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.293679+00:00",
+    "runs": 342
   },
   "StockX": {
     "consecutive_failures": 0,
     "last_job_count": 24,
-    "last_success": "2026-11-28T21:45:02.235944+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.952250+00:00",
+    "runs": 342
   },
   "Strava": {
     "consecutive_failures": 0,
     "last_job_count": 23,
-    "last_success": "2026-11-28T21:44:59.110855+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.289312+00:00",
+    "runs": 342
   },
   "Stripe": {
     "consecutive_failures": 0,
@@ -1570,83 +1570,83 @@
   "Stytch": {
     "consecutive_failures": 0,
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:44:58.962025+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.315855+00:00",
+    "runs": 342
   },
   "Substack": {
     "consecutive_failures": 0,
     "last_job_count": 20,
-    "last_success": "2026-11-28T21:44:59.139176+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.337045+00:00",
+    "runs": 342
   },
   "Sumo Logic": {
     "consecutive_failures": 0,
     "last_job_count": 26,
-    "last_success": "2026-11-28T21:44:59.246026+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.395717+00:00",
+    "runs": 342
   },
   "Supabase": {
     "consecutive_failures": 0,
     "last_job_count": 82,
-    "last_success": "2026-11-28T21:44:59.387162+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.422179+00:00",
+    "runs": 342
   },
   "SurveyMonkey": {
     "consecutive_failures": 0,
     "last_job_count": 45,
-    "last_success": "2026-11-28T21:45:02.319219+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.933028+00:00",
+    "runs": 342
   },
   "Sysdig": {
     "consecutive_failures": 0,
     "last_job_count": 34,
-    "last_success": "2026-11-28T21:44:59.394070+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.745689+00:00",
+    "runs": 342
   },
   "Tailscale": {
     "consecutive_failures": 0,
     "last_job_count": 87,
-    "last_success": "2026-11-28T21:44:59.361699+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.573536+00:00",
+    "runs": 342
   },
   "TaskRabbit": {
     "consecutive_failures": 0,
     "last_job_count": 13,
-    "last_success": "2026-11-28T21:44:59.301192+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.593140+00:00",
+    "runs": 342
   },
   "Teladoc Health": {
     "consecutive_failures": 0,
     "last_job_count": 2,
-    "last_success": "2026-11-28T21:45:02.497341+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:21.095504+00:00",
+    "runs": 342
   },
   "Temporal": {
     "consecutive_failures": 0,
     "last_job_count": 90,
-    "last_success": "2026-11-28T21:44:59.437846+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.680300+00:00",
+    "runs": 342
   },
   "Thoughtworks": {
-    "consecutive_failures": 12,
+    "consecutive_failures": 13,
     "failure_alerted_at_run": 331,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/thoughtworks/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/thoughtworks/jobs?content=true",
-    "last_failure": "2026-11-28T21:45:05.688298+00:00",
+    "last_failure": "2026-11-29T03:03:24.372855+00:00",
     "last_job_count": 31,
     "last_success": "2026-11-24T02:54:47.214912+00:00",
-    "runs": 341
+    "runs": 342
   },
   "Thumbtack": {
     "consecutive_failures": 0,
     "last_job_count": 43,
-    "last_success": "2026-11-28T21:44:59.410211+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.645236+00:00",
+    "runs": 342
   },
   "Toast": {
     "consecutive_failures": 0,
     "last_job_count": 298,
-    "last_success": "2026-11-28T21:44:59.691950+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.936354+00:00",
+    "runs": 342
   },
   "Together AI": {
     "consecutive_failures": 0,
@@ -1657,14 +1657,14 @@
   "TripAdvisor": {
     "consecutive_failures": 0,
     "last_job_count": 16,
-    "last_success": "2026-11-28T21:44:59.471573+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.729895+00:00",
+    "runs": 342
   },
   "Truveta": {
     "consecutive_failures": 0,
     "last_job_count": 34,
-    "last_success": "2026-11-28T21:45:02.615755+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:21.070850+00:00",
+    "runs": 342
   },
   "Twilio": {
     "consecutive_failures": 0,
@@ -1675,97 +1675,97 @@
   "Twitch": {
     "consecutive_failures": 0,
     "last_job_count": 54,
-    "last_success": "2026-11-28T21:44:59.525265+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.970077+00:00",
+    "runs": 342
   },
   "U-Haul": {
     "consecutive_failures": 0,
     "last_job_count": 7,
-    "last_success": "2026-11-28T21:45:05.413289+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:24.076676+00:00",
+    "runs": 331
   },
   "US Bank": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:45:02.934851+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:21.232523+00:00",
+    "runs": 342
   },
   "Uber": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:45:02.774034+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:21.157830+00:00",
+    "runs": 342
   },
   "Uber Freight": {
     "consecutive_failures": 0,
     "last_job_count": 76,
-    "last_success": "2026-11-28T21:45:02.921731+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:21.230750+00:00",
+    "runs": 342
   },
   "Udacity": {
     "consecutive_failures": 0,
     "last_job_count": 20,
-    "last_success": "2026-11-28T21:44:59.491930+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.766127+00:00",
+    "runs": 342
   },
   "Udemy": {
     "consecutive_failures": 0,
     "last_job_count": 3,
-    "last_success": "2026-11-28T21:44:59.528785+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.851459+00:00",
+    "runs": 342
   },
   "Unit": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:44:59.585715+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.837698+00:00",
+    "runs": 342
   },
   "Vanta": {
     "consecutive_failures": 0,
     "last_job_count": 61,
-    "last_success": "2026-11-28T21:44:59.714245+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.997505+00:00",
+    "runs": 342
   },
   "Vectara": {
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/vectara/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/vectara/jobs?content=true",
     "last_failure": "2026-09-03T07:12:00.156093+00:00",
     "last_job_count": 4,
-    "last_success": "2026-11-28T21:44:59.652798+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:17.939938+00:00",
+    "runs": 342
   },
   "Veeva Systems": {
     "consecutive_failures": 0,
     "last_job_count": 100,
-    "last_success": "2026-11-28T21:45:04.504341+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.288895+00:00",
+    "runs": 342
   },
   "Vercel": {
     "consecutive_failures": 0,
     "last_job_count": 85,
-    "last_success": "2026-11-28T21:44:59.748161+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.093987+00:00",
+    "runs": 342
   },
   "Virtuous Software": {
     "consecutive_failures": 0,
     "last_job_count": 9,
-    "last_success": "2026-11-28T21:45:05.506186+00:00",
-    "runs": 330
+    "last_success": "2026-11-29T03:03:23.879685+00:00",
+    "runs": 331
   },
   "Vivid Seats": {
-    "consecutive_failures": 98,
+    "consecutive_failures": 99,
     "failure_alerted_at_run": 335,
     "last_error": "GET https://api.ashbyhq.com/posting-api/job-board/vivid failed after 3 attempts: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/vivid?includeCompensation=true",
-    "last_failure": "2026-11-28T21:45:02.849213+00:00",
+    "last_failure": "2026-11-29T03:03:21.167969+00:00",
     "last_job_count": 5,
     "last_success": "2026-10-28T08:36:15.544283+00:00",
-    "runs": 341
+    "runs": 342
   },
   "Wayfair": {
     "consecutive_failures": 0,
     "last_job_count": 1,
-    "last_success": "2026-11-28T21:45:03.228595+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:21.380444+00:00",
+    "runs": 342
   },
   "Waymo": {
     "consecutive_failures": 0,
@@ -1776,88 +1776,88 @@
   "Wealthfront": {
     "consecutive_failures": 0,
     "last_job_count": 19,
-    "last_success": "2026-11-28T21:45:00.000283+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.317568+00:00",
+    "runs": 342
   },
   "Weaviate": {
     "consecutive_failures": 0,
     "last_job_count": 2,
-    "last_success": "2026-11-28T21:44:59.830285+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.029551+00:00",
+    "runs": 342
   },
   "Webflow": {
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/webflow/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/webflow/jobs?content=true",
     "last_failure": "2026-10-17T00:31:01.965007+00:00",
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:44:59.812275+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.097153+00:00",
+    "runs": 342
   },
   "Western Digital": {
     "consecutive_failures": 0,
     "last_job_count": 334,
-    "last_success": "2026-11-28T21:45:05.753035+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:24.532592+00:00",
+    "runs": 342
   },
   "Whoop": {
     "consecutive_failures": 0,
     "last_job_count": 107,
-    "last_success": "2026-11-28T21:44:59.945918+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.195074+00:00",
+    "runs": 342
   },
   "Wise": {
     "consecutive_failures": 0,
     "last_job_count": 18,
-    "last_success": "2026-11-28T21:44:59.896836+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.157267+00:00",
+    "runs": 342
   },
   "Wiz": {
     "consecutive_failures": 0,
     "last_job_count": 0,
-    "last_success": "2026-11-28T21:44:59.947297+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.195944+00:00",
+    "runs": 342
   },
   "WorkOS": {
     "consecutive_failures": 0,
     "last_job_count": 26,
-    "last_success": "2026-11-28T21:45:00.054469+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.243996+00:00",
+    "runs": 342
   },
   "Yext": {
     "consecutive_failures": 0,
     "last_job_count": 35,
-    "last_success": "2026-11-28T21:45:03.766932+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:21.325631+00:00",
+    "runs": 342
   },
   "Yubico": {
     "consecutive_failures": 0,
     "last_job_count": 18,
-    "last_success": "2026-11-28T21:45:00.044073+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.271581+00:00",
+    "runs": 342
   },
   "Yugabyte": {
     "consecutive_failures": 0,
     "last_job_count": 19,
-    "last_success": "2026-11-28T21:45:00.028421+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.312412+00:00",
+    "runs": 342
   },
   "Zapier": {
     "consecutive_failures": 0,
     "last_job_count": 9,
-    "last_success": "2026-11-28T21:45:00.061603+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.324509+00:00",
+    "runs": 342
   },
   "Zocdoc": {
     "consecutive_failures": 0,
     "last_job_count": 63,
-    "last_success": "2026-11-28T21:45:00.184656+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:18.401072+00:00",
+    "runs": 342
   },
   "Zoox": {
     "consecutive_failures": 0,
     "last_job_count": 100,
-    "last_success": "2026-11-28T21:45:00.418259+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:20.071914+00:00",
+    "runs": 342
   },
   "Zscaler": {
     "consecutive_failures": 0,
@@ -1868,19 +1868,19 @@
   "Zuora": {
     "consecutive_failures": 0,
     "last_job_count": 44,
-    "last_success": "2026-11-28T21:45:04.413098+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:21.426812+00:00",
+    "runs": 342
   },
   "iHeartMedia": {
     "consecutive_failures": 0,
     "last_job_count": 4,
-    "last_success": "2026-11-28T21:45:01.280145+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:19.958910+00:00",
+    "runs": 342
   },
   "project44": {
     "consecutive_failures": 0,
     "last_job_count": 15,
-    "last_success": "2026-11-28T21:44:57.522204+00:00",
-    "runs": 341
+    "last_success": "2026-11-29T03:03:15.888226+00:00",
+    "runs": 342
   }
 }
