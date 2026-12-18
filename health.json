@@ -10,8 +10,8 @@
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/aqr/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/aqr/jobs?content=true",
     "last_failure": "2026-12-12T14:06:10.677378+00:00",
     "last_job_count": 48,
-    "last_success": "2026-12-18T09:14:03.768142+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:11.256672+00:00",
+    "runs": 577
   },
   "Abnormal Security": {
     "consecutive_failures": 30,
@@ -33,8 +33,8 @@
     "last_error": "Expecting value: line 1 column 1 (char 0)",
     "last_failure": "2026-12-12T07:33:45.409280+00:00",
     "last_job_count": 40,
-    "last_success": "2026-12-18T09:14:04.552770+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:12.084917+00:00",
+    "runs": 577
   },
   "Adyen": {
     "consecutive_failures": 0,
@@ -52,9 +52,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/airbnb/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/airbnb/jobs?content=true",
     "last_failure": "2026-12-12T14:06:05.966400+00:00",
-    "last_job_count": 180,
-    "last_success": "2026-12-18T09:14:02.310400+00:00",
-    "runs": 576
+    "last_job_count": 182,
+    "last_success": "2026-12-18T17:37:10.272517+00:00",
+    "runs": 577
   },
   "Airbyte": {
     "consecutive_failures": 0,
@@ -79,8 +79,8 @@
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/akunacapital/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/akunacapital/jobs?content=true",
     "last_failure": "2026-12-12T14:06:09.037261+00:00",
     "last_job_count": 31,
-    "last_success": "2026-12-18T09:14:03.584651+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:11.165180+00:00",
+    "runs": 577
   },
   "Align Technology": {
     "consecutive_failures": 0,
@@ -125,9 +125,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/anthropic/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
     "last_failure": "2026-12-12T14:06:05.969560+00:00",
-    "last_job_count": 721,
-    "last_success": "2026-12-18T09:14:03.137865+00:00",
-    "runs": 576
+    "last_job_count": 720,
+    "last_success": "2026-12-18T17:37:11.649816+00:00",
+    "runs": 577
   },
   "Anyscale": {
     "consecutive_failures": 119,
@@ -263,8 +263,8 @@
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/brex/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/brex/jobs?content=true",
     "last_failure": "2026-12-12T14:06:05.972024+00:00",
     "last_job_count": 274,
-    "last_success": "2026-12-18T09:14:02.315891+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:10.309433+00:00",
+    "runs": 577
   },
   "Brilliant": {
     "consecutive_failures": 0,
@@ -334,9 +334,9 @@
   },
   "Cerebras": {
     "consecutive_failures": 0,
-    "last_job_count": 113,
-    "last_success": "2026-12-18T09:14:03.817443+00:00",
-    "runs": 576
+    "last_job_count": 107,
+    "last_success": "2026-12-18T17:37:11.283290+00:00",
+    "runs": 577
   },
   "Chainguard": {
     "consecutive_failures": 0,
@@ -404,9 +404,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
     "last_failure": "2026-12-12T14:06:05.969596+00:00",
-    "last_job_count": 558,
-    "last_success": "2026-12-18T09:14:03.568156+00:00",
-    "runs": 576
+    "last_job_count": 561,
+    "last_success": "2026-12-18T17:37:11.149454+00:00",
+    "runs": 577
   },
   "Cloudinary": {
     "consecutive_failures": 0,
@@ -425,8 +425,8 @@
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/coinbase/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/coinbase/jobs?content=true",
     "last_failure": "2026-12-12T14:06:05.971160+00:00",
     "last_job_count": 223,
-    "last_success": "2026-12-18T09:14:02.310277+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:10.128978+00:00",
+    "runs": 577
   },
   "Column": {
     "consecutive_failures": 0,
@@ -474,17 +474,17 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/databricks/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true",
     "last_failure": "2026-12-12T14:06:05.969587+00:00",
-    "last_job_count": 752,
-    "last_success": "2026-12-18T09:14:03.031730+00:00",
-    "runs": 576
+    "last_job_count": 750,
+    "last_success": "2026-12-18T17:37:10.985861+00:00",
+    "runs": 577
   },
   "Datadog": {
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/datadog/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true",
     "last_failure": "2026-12-12T14:06:10.992786+00:00",
-    "last_job_count": 402,
-    "last_success": "2026-12-18T09:14:04.319296+00:00",
-    "runs": 576
+    "last_job_count": 395,
+    "last_success": "2026-12-18T17:37:11.929892+00:00",
+    "runs": 577
   },
   "Deel": {
     "consecutive_failures": 0,
@@ -502,9 +502,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/discord/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/discord/jobs?content=true",
     "last_failure": "2026-12-12T14:06:05.970588+00:00",
-    "last_job_count": 24,
-    "last_success": "2026-12-18T09:14:02.017258+00:00",
-    "runs": 576
+    "last_job_count": 23,
+    "last_success": "2026-12-18T17:37:10.019308+00:00",
+    "runs": 577
   },
   "Disney": {
     "consecutive_failures": 0,
@@ -570,9 +570,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/figma/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/figma/jobs?content=true",
     "last_failure": "2026-12-12T14:06:07.792411+00:00",
-    "last_job_count": 155,
-    "last_success": "2026-12-18T09:14:02.410566+00:00",
-    "runs": 576
+    "last_job_count": 156,
+    "last_success": "2026-12-18T17:37:10.378434+00:00",
+    "runs": 577
   },
   "Figure AI": {
     "consecutive_failures": 0,
@@ -752,8 +752,8 @@
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/imc/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/imc/jobs?content=true",
     "last_failure": "2026-12-12T14:06:11.423697+00:00",
     "last_job_count": 135,
-    "last_success": "2026-12-18T09:14:04.071819+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:11.720424+00:00",
+    "runs": 577
   },
   "Improbable": {
     "consecutive_failures": 0,
@@ -805,16 +805,16 @@
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/janestreet/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/janestreet/jobs?content=true",
     "last_failure": "2026-12-12T14:06:12.107582+00:00",
     "last_job_count": 214,
-    "last_success": "2026-12-18T09:14:04.107137+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:11.694692+00:00",
+    "runs": 577
   },
   "Jump Trading": {
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/jumptrading/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/jumptrading/jobs?content=true",
     "last_failure": "2026-12-12T14:06:12.111058+00:00",
-    "last_job_count": 58,
-    "last_success": "2026-12-18T09:14:04.034215+00:00",
-    "runs": 576
+    "last_job_count": 57,
+    "last_success": "2026-12-18T17:37:11.749812+00:00",
+    "runs": 577
   },
   "Justworks": {
     "consecutive_failures": 0,
@@ -918,9 +918,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/lyft/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/lyft/jobs?content=true",
     "last_failure": "2026-12-12T14:06:09.035577+00:00",
-    "last_job_count": 148,
-    "last_success": "2026-12-18T09:14:03.377827+00:00",
-    "runs": 576
+    "last_job_count": 147,
+    "last_success": "2026-12-18T17:37:10.429311+00:00",
+    "runs": 577
   },
   "Lyra Health": {
     "consecutive_failures": 0,
@@ -1020,9 +1020,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/mongodb/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/mongodb/jobs?content=true",
     "last_failure": "2026-12-12T14:06:12.106226+00:00",
-    "last_job_count": 450,
-    "last_success": "2026-12-18T09:14:04.645776+00:00",
-    "runs": 576
+    "last_job_count": 454,
+    "last_success": "2026-12-18T17:37:12.503521+00:00",
+    "runs": 577
   },
   "Motive": {
     "consecutive_failures": 0,
@@ -1041,8 +1041,8 @@
     "last_error": "Expecting value: line 1 column 1 (char 0)",
     "last_failure": "2026-12-12T07:33:45.751914+00:00",
     "last_job_count": 40,
-    "last_success": "2026-12-18T09:14:05.018396+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:12.754758+00:00",
+    "runs": 577
   },
   "Natera": {
     "consecutive_failures": 0,
@@ -1115,8 +1115,8 @@
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/notion/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/notion/jobs?content=true",
     "last_failure": "2026-08-16T23:42:56.123086+00:00",
     "last_job_count": 172,
-    "last_success": "2026-12-18T09:14:04.364511+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:12.185470+00:00",
+    "runs": 577
   },
   "Nubank": {
     "consecutive_failures": 0,
@@ -1128,9 +1128,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/nuro/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/nuro/jobs?content=true",
     "last_failure": "2026-12-12T14:06:12.110151+00:00",
-    "last_job_count": 89,
-    "last_success": "2026-12-18T09:14:04.463179+00:00",
-    "runs": 576
+    "last_job_count": 91,
+    "last_success": "2026-12-18T17:37:12.135005+00:00",
+    "runs": 577
   },
   "Nylas": {
     "consecutive_failures": 0,
@@ -1145,13 +1145,13 @@
     "runs": 380
   },
   "Old Mission Capital": {
-    "consecutive_failures": 284,
+    "consecutive_failures": 285,
     "failure_alerted_at_run": 564,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/oldmissioncapital/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/oldmissioncapital/jobs?content=true",
-    "last_failure": "2026-12-18T09:14:07.356438+00:00",
+    "last_failure": "2026-12-18T17:37:15.170503+00:00",
     "last_job_count": 0,
     "last_success": "2026-10-21T08:19:58.939983+00:00",
-    "runs": 576
+    "runs": 577
   },
   "Olo": {
     "consecutive_failures": 0,
@@ -1161,9 +1161,9 @@
   },
   "OpenAI": {
     "consecutive_failures": 0,
-    "last_job_count": 890,
-    "last_success": "2026-12-18T09:14:04.956254+00:00",
-    "runs": 576
+    "last_job_count": 903,
+    "last_success": "2026-12-18T17:37:12.819222+00:00",
+    "runs": 577
   },
   "Optiver": {
     "consecutive_failures": 0,
@@ -1200,8 +1200,8 @@
     "last_error": "GET https://api.lever.co/v0/postings/palantir failed after 3 attempts: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
     "last_failure": "2026-11-17T11:33:32.871036+00:00",
     "last_job_count": 100,
-    "last_success": "2026-12-18T09:14:05.120989+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:12.292743+00:00",
+    "runs": 577
   },
   "Paradox": {
     "consecutive_failures": 0,
@@ -1267,9 +1267,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/point72/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/point72/jobs?content=true",
     "last_failure": "2026-12-12T14:06:14.196638+00:00",
-    "last_job_count": 199,
-    "last_success": "2026-12-18T09:14:04.826591+00:00",
-    "runs": 576
+    "last_job_count": 200,
+    "last_success": "2026-12-18T17:37:12.341886+00:00",
+    "runs": 577
   },
   "Poshmark": {
     "consecutive_failures": 0,
@@ -1278,13 +1278,13 @@
     "runs": 380
   },
   "Postman": {
-    "consecutive_failures": 486,
+    "consecutive_failures": 487,
     "failure_alerted_at_run": 542,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/postman/jobs failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true",
-    "last_failure": "2026-12-18T09:14:07.824016+00:00",
+    "last_failure": "2026-12-18T17:37:15.360718+00:00",
     "last_job_count": 47,
     "last_success": "2026-09-16T18:48:10.017573+00:00",
-    "runs": 576
+    "runs": 577
   },
   "Postscript": {
     "consecutive_failures": 0,
@@ -1390,16 +1390,16 @@
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/robinhood/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/robinhood/jobs?content=true",
     "last_failure": "2026-12-12T14:06:09.038438+00:00",
     "last_job_count": 214,
-    "last_success": "2026-12-18T09:14:03.687332+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:10.552331+00:00",
+    "runs": 577
   },
   "Roblox": {
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/roblox/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/roblox/jobs?content=true",
     "last_failure": "2026-12-12T14:06:14.487177+00:00",
     "last_job_count": 253,
-    "last_success": "2026-12-18T09:14:05.104536+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:12.689969+00:00",
+    "runs": 577
   },
   "Rocket Lab": {
     "consecutive_failures": 0,
@@ -1430,16 +1430,16 @@
     "last_error": "POST https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs failed after 3 attempts: HTTP 429",
     "last_failure": "2026-10-19T18:38:51.455232+00:00",
     "last_job_count": 40,
-    "last_success": "2026-12-18T09:14:04.644638+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:12.204541+00:00",
+    "runs": 577
   },
   "Samsara": {
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/samsara/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/samsara/jobs?content=true",
     "last_failure": "2026-12-12T14:06:15.171744+00:00",
-    "last_job_count": 310,
-    "last_success": "2026-12-18T09:14:05.343797+00:00",
-    "runs": 576
+    "last_job_count": 308,
+    "last_success": "2026-12-18T17:37:13.179153+00:00",
+    "runs": 577
   },
   "Sanity": {
     "consecutive_failures": 0,
@@ -1483,8 +1483,8 @@
   "Sentry": {
     "consecutive_failures": 0,
     "last_job_count": 38,
-    "last_success": "2026-12-18T09:14:04.969813+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:12.514341+00:00",
+    "runs": 577
   },
   "ServiceNow": {
     "consecutive_failures": 0,
@@ -1502,9 +1502,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/sigmacomputing/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/sigmacomputing/jobs?content=true",
     "last_failure": "2026-12-12T14:06:15.174830+00:00",
-    "last_job_count": 71,
-    "last_success": "2026-12-18T09:14:05.165380+00:00",
-    "runs": 576
+    "last_job_count": 73,
+    "last_success": "2026-12-18T17:37:12.947536+00:00",
+    "runs": 577
   },
   "SimpliSafe": {
     "consecutive_failures": 0,
@@ -1538,9 +1538,9 @@
   },
   "Snowflake": {
     "consecutive_failures": 0,
-    "last_job_count": 403,
-    "last_success": "2026-12-18T09:14:05.454494+00:00",
-    "runs": 576
+    "last_job_count": 402,
+    "last_success": "2026-12-18T17:37:12.919157+00:00",
+    "runs": 577
   },
   "Snyk": {
     "consecutive_failures": 0,
@@ -1592,8 +1592,8 @@
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/squarepointcapital/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/squarepointcapital/jobs?content=true",
     "last_failure": "2026-12-12T14:06:15.223024+00:00",
     "last_job_count": 84,
-    "last_success": "2026-12-18T09:14:05.365395+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:12.967176+00:00",
+    "runs": 577
   },
   "StarTree": {
     "consecutive_failures": 0,
@@ -1618,8 +1618,8 @@
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/stripe/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
     "last_failure": "2026-12-12T14:06:09.039338+00:00",
     "last_job_count": 742,
-    "last_success": "2026-12-18T09:14:04.019200+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:12.109872+00:00",
+    "runs": 577
   },
   "Stytch": {
     "consecutive_failures": 0,
@@ -1707,8 +1707,8 @@
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/togetherai/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/togetherai/jobs?content=true",
     "last_failure": "2026-12-12T14:06:15.349830+00:00",
     "last_job_count": 82,
-    "last_success": "2026-12-18T09:14:05.478760+00:00",
-    "runs": 576
+    "last_success": "2026-12-18T17:37:13.002361+00:00",
+    "runs": 577
   },
   "TripAdvisor": {
     "consecutive_failures": 0,
@@ -1726,9 +1726,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/twilio/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/twilio/jobs?content=true",
     "last_failure": "2026-12-12T14:06:09.039929+00:00",
-    "last_job_count": 108,
-    "last_success": "2026-12-18T09:14:03.748932+00:00",
-    "runs": 576
+    "last_job_count": 107,
+    "last_success": "2026-12-18T17:37:11.238479+00:00",
+    "runs": 577
   },
   "Twitch": {
     "consecutive_failures": 0,
@@ -1832,9 +1832,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/waymo/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/waymo/jobs?content=true",
     "last_failure": "2026-12-12T14:06:15.350394+00:00",
-    "last_job_count": 321,
-    "last_success": "2026-12-18T09:14:05.608379+00:00",
-    "runs": 576
+    "last_job_count": 320,
+    "last_success": "2026-12-18T17:37:13.252634+00:00",
+    "runs": 577
   },
   "Wealthfront": {
     "consecutive_failures": 0,
@@ -1926,9 +1926,9 @@
     "consecutive_failures": 0,
     "last_error": "GET https://boards-api.greenhouse.io/v1/boards/zscaler/jobs failed after 3 attempts: 403 Client Error: Forbidden for url: https://boards-api.greenhouse.io/v1/boards/zscaler/jobs?content=true",
     "last_failure": "2026-12-12T14:06:17.265792+00:00",
-    "last_job_count": 345,
-    "last_success": "2026-12-18T09:14:05.763616+00:00",
-    "runs": 576
+    "last_job_count": 347,
+    "last_success": "2026-12-18T17:37:13.478671+00:00",
+    "runs": 577
   },
   "Zuora": {
     "consecutive_failures": 0,
